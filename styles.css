@@ -1,0 +1,71 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+}
+.container {
+font-size: 30px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x1080?text=Restaurant+Hero');
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 650px;
+}
+.card-body {
+    padding: 20px;
+    font-size: 30px;
+}
+
+.card-body p .card-text {
+    font-size: 18px;
+    color: #666;
+    background-color: greenyellow;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.btn-primary {
+    background-color: #d2691e;
+    border-color: #d2691e;
+    width: 250px;
+}
+
+.btn-primary:hover {
+    background-color: #b8571f;
+    border-color: #b8571f;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #d2691e;
+}
+
+.testimonial-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.py{
+    background-color: #ff9f5b;
+    border-radius: 20px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
